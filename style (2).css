@@ -1,0 +1,459 @@
+/* Базовый сброс и общие настройки (1200px и выше — большие экраны) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #201b2d;
+    background-color: #ffffff;
+    line-height: 1.5;
+}
+
+.container {
+    width: 1140px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ==================== HEADER ==================== */
+.header {
+    background: linear-gradient(115deg, #4dbbfe 0%, #388fe3 100%);
+    color: #ffffff;
+    padding-top: 50px;
+    padding-bottom: 85px;
+    transition: background 0.4s ease;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.logo img {
+    height: 36px;
+    width: auto;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 530px;
+}
+
+.hero-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 25px;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-text {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 38px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffd429;
+    color: #2e2a1b;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 18px 42px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #f5c710;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==================== FEATURES ==================== */
+.features {
+    padding-top: 95px;
+    padding-bottom: 110px;
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    color: #201b2d;
+}
+
+.features-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 70px;
+}
+
+.title-icon {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.features-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 320px;
+}
+
+.feature-icon {
+    height: 62px;
+    width: auto;
+    margin-bottom: 28px;
+    object-fit: contain;
+}
+
+.feature-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: #201b2d;
+}
+
+.feature-desc {
+    font-size: 15px;
+    color: #5c5966;
+    line-height: 1.6;
+    max-width: 280px;
+}
+
+/* ==================== CALLBACK & SECOND FORM ==================== */
+.callback {
+    background-color: #ecf3f8;
+    padding-top: 95px;
+    padding-bottom: 105px;
+}
+
+.calc-section {
+    background-color: #ffffff;
+    padding-top: 95px;
+    padding-bottom: 105px;
+    border-top: 1px solid #e1e8ee;
+}
+
+.callback-title {
+    margin-bottom: 55px;
+}
+
+.callback-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 460px;
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 16px;
+}
+
+.form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #d5dde3;
+    border-radius: 3px;
+    padding: 15px 22px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    color: #201b2d;
+    outline: none;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #8b929a;
+}
+
+.form-textarea {
+    height: 75px;
+    resize: none;
+}
+
+.error-msg {
+    font-size: 13px;
+    color: #d93025;
+    min-height: 18px;
+}
+
+.result-box {
+    width: 460px;
+    max-width: 100%;
+    margin: 24px auto 0;
+    padding: 18px 22px;
+    background-color: #e8f5e9;
+    border: 1px solid #81c784;
+    border-radius: 4px;
+    color: #1b5e20;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.btn-submit {
+    width: 100%;
+    margin-top: 4px;
+    padding: 18px 20px;
+    font-size: 15px;
+}
+
+/* ==================== FOOTER ==================== */
+.footer {
+    background-color: #164d7a;
+    color: #ffffff;
+    padding: 45px 0;
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.footer-text {
+    font-size: 14px;
+}
+
+.footer-subtext {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* =========================================================================
+   МЕДИА-ЗАПРОС 1: от 1200px и выше (Версия для больших экранов)
+   ========================================================================= */
+@media (min-width: 1200px) {
+    .container {
+        width: 1140px;
+    }
+}
+
+/* =========================================================================
+   МЕДИА-ЗАПРОС 2: от 992px до 1199px (Планшеты и небольшие ноутбуки)
+   Изменяем сетку карточек на 2 колонки, увеличиваем отступы и шрифты
+   ========================================================================= */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .container {
+        width: 960px;
+        padding: 0 24px;
+    }
+
+    .header {
+        padding-top: 60px;
+        padding-bottom: 95px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .hero-image img {
+        max-width: 420px;
+    }
+
+    .features,
+    .callback,
+    .calc-section {
+        padding-top: 105px;
+        padding-bottom: 115px;
+    }
+
+    .section-title {
+        font-size: 34px;
+    }
+
+    /* Перестраиваем сетку преимуществ в 2 колонки */
+    .features-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 45px 50px;
+    }
+
+    .feature-item {
+        width: calc(50% - 25px);
+    }
+
+    .feature-heading {
+        font-size: 21px;
+    }
+
+    .feature-desc {
+        font-size: 17px;
+        max-width: 340px;
+    }
+}
+
+/* =========================================================================
+   МЕДИА-ЗАПРОС 3: от 768px до 991px (Мобильная / планшетная версия в 1 колонку)
+   Преобразуем макет в 1 колонку, увеличиваем шрифты и кнопки под палец
+   ========================================================================= */
+@media (max-width: 991px) {
+    .container {
+        width: 720px;
+        padding: 0 20px;
+    }
+
+    .header {
+        padding-top: 40px;
+        padding-bottom: 70px;
+    }
+
+    .logo {
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    /* Первый экран в одну колонку */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-title {
+        font-size: 34px;
+    }
+
+    .hero-title br,
+    .hero-text br {
+        display: none;
+    }
+
+    .hero-text {
+        font-size: 18px;
+        max-width: 580px;
+    }
+
+    .hero-image {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        max-width: 380px;
+    }
+
+    /* Увеличенные кнопки для удобного нажатия пальцем */
+    .btn {
+        min-height: 58px;
+        padding: 18px 48px;
+        font-size: 18px;
+        border-radius: 8px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    /* Секция преимуществ в 1 колонку */
+    .features-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .feature-item {
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .feature-heading {
+        font-size: 22px;
+    }
+
+    .feature-desc {
+        font-size: 18px;
+        max-width: 440px;
+    }
+
+    /* Формы и поля ввода */
+    .callback-form,
+    .result-box {
+        width: 100%;
+        max-width: 540px;
+    }
+
+    .form-input,
+    .form-textarea {
+        padding: 18px 22px;
+        font-size: 17px;
+    }
+
+    .btn-submit {
+        min-height: 60px;
+        font-size: 18px;
+    }
+
+    .footer-text {
+        font-size: 16px;
+    }
+
+    .footer-subtext {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps — Лабораторная работа №8 (Адаптивность)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ПЕРВЫЙ ЭКРАН (HEADER) -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <div class="logo">
+                <img src="img/logo.png" alt="Apps">
+            </div>
+
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title" id="heroTitle">
+                        Мы Вам поможем,<br>
+                        даже если Вы этого не хотите!
+                    </h1>
+                    <p class="hero-text">
+                        Наша компания сама создаст для Вас дизайн,<br>
+                        нарисует картинки и напишет код. Вам останется<br>
+                        только оплатить счета! 😊
+                    </p>
+                    <a href="#callback" class="btn">Готов заказать...</a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="img/phone.png" alt="Макет приложения на смартфоне">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main>
+        <!-- СЕКЦИЯ ПРЕИМУЩЕСТВ -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title features-title">
+                    Что Вам необходимо?
+                    <img src="img/icon-note.png" alt="" class="title-icon">
+                </h2>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <img src="img/icon-ruler.png" alt="" class="feature-icon">
+                        <h3 class="feature-heading">Что-то важное!</h3>
+                        <p class="feature-desc">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit
+                        </p>
+                    </div>
+
+                    <div class="feature-item">
+                        <img src="img/icon-balloon.png" alt="" class="feature-icon">
+                        <h3 class="feature-heading">А может быть это?</h3>
+                        <p class="feature-desc">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit
+                        </p>
+                    </div>
+
+                    <div class="feature-item">
+                        <img src="img/icon-flag.png" alt="" class="feature-icon">
+                        <h3 class="feature-heading">Возможно, и это тоже!!!</h3>
+                        <p class="feature-desc">
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПЕРВАЯ ФОРМА: ЗАКАЗ ОБРАТНОГО ЗВОНКА (HTML5 ВАЛИДАЦИЯ) -->
+        <section class="callback" id="callback">
+            <div class="container">
+                <h2 class="section-title callback-title">Форма заказа обратного звонка</h2>
+
+                <form action="#" class="callback-form" id="callbackForm">
+                    <input type="text" class="form-input" placeholder="Ваше имя (не 'admin123')" required minlength="2" maxlength="40">
+                    <input type="email" class="form-input" placeholder="E-mail (рабочий, не info@mail.ru)" required>
+                    <input type="tel" class="form-input" placeholder="Телефон (мы не спамим, честно!)" required pattern="[0-9+\-\s\(\)]{7,20}">
+                    <textarea class="form-textarea" placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?" required minlength="5"></textarea>
+                    <button type="submit" class="btn btn-submit">Спасите мой бизнес!</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ВТОРАЯ ФОРМА: РАСЧЕТ СТОИМОСТИ ПРОЕКТА (JS ВАЛИДАЦИЯ) -->
+        <section class="calc-section" id="calcSection">
+            <div class="container">
+                <h2 class="section-title callback-title">Быстрый расчет стоимости проекта</h2>
+
+                <form action="#" class="callback-form" id="projectForm" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="projName" class="form-input" placeholder="Название вашего проекта или компании">
+                        <span class="error-msg" id="errProjName"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="projEmail" class="form-input" placeholder="E-mail для отправки сметы">
+                        <span class="error-msg" id="errProjEmail"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="number" id="projBudget" class="form-input" placeholder="Планируемый бюджет (в рублях, от 5000)">
+                        <span class="error-msg" id="errProjBudget"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="date" id="projDate" class="form-input">
+                        <span class="error-msg" id="errProjDate"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit">Рассчитать стоимость</button>
+                </form>
+
+                <div class="result-box" id="projectResult" style="display: none;"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© Все на этом сайте защищено</p>
+            <p class="footer-subtext">БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
